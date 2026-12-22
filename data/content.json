@@ -1,12 +1,11 @@
 [
   {
     "id": 1,
-    "script": "Replace this with your first reviewed script.",
-    "caption": "Replace this caption.",
-    "hashtags": ["marketing", "business"],
-    "first_comment": "",
+    "script": "Most people don't buy because you shouted louder. They buy because they understood you. So before your next post, ask one question: what problem does my customer want solved today? Say that first, in simple words. Then show how you solve it.",
+    "caption": "Say the problem first, then the solution.",
+    "hashtags": ["marketing", "business", "smallbusiness"],
+    "first_comment": "What problem does your business solve?",
     "platforms": ["tiktok", "instagram"],
-    "status": "draft"
+    "status": "unused"
   }
 ]
-.
