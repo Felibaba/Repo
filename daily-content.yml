@@ -1,0 +1,71 @@
+name: Daily content
+on:
+  schedule:
+    - cron: "17 8 * * *"   # UTC. 08:17 UTC = 09:17 in Lagos
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Render only, do not publish"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-content
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Felibaba/Animate2
+          ref: ${{ vars.ANIMATE2_REF || 'main' }}
+          path: animate2
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chrome
+          sudo apt-get install -y ffmpeg xvfb fonts-noto-color-emoji
+      - name: Save the app's code (without images) for troubleshooting
+        run: mkdir -p output && python tools/probe_app.py animate2/index.html > output/animate2_source.txt
+      - name: Configure git
+        run: |
+          git config user.name "content-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Run pipeline
+        run: xvfb-run -a python src/main.py
+        env:
+          PERSIST_GIT: "1"
+          # Publishes only when not a manual dry run AND (manual, or PUBLISH_ENABLED is true)
+          DRY_RUN: ${{ ((github.event_name == 'workflow_dispatch' && inputs.dry_run) || (github.event_name == 'schedule' && vars.PUBLISH_ENABLED != 'true')) && '1' || '0' }}
+          TTS_API_URL: ${{ secrets.TTS_API_URL }}
+          TTS_API_KEY: ${{ secrets.TTS_API_KEY }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          TTS_BODY_TEMPLATE: ${{ vars.TTS_BODY_TEMPLATE }}
+          TTS_METHOD: ${{ vars.TTS_METHOD }}
+          TTS_AUTH_HEADER: ${{ vars.TTS_AUTH_HEADER }}
+          TTS_AUTH_PREFIX: ${{ vars.TTS_AUTH_PREFIX || 'Bearer ' }}
+          TTS_RESPONSE_TYPE: ${{ vars.TTS_RESPONSE_TYPE }}
+          TTS_RESPONSE_FIELD: ${{ vars.TTS_RESPONSE_FIELD }}
+          ZERNIO_ACCOUNT_IDS: ${{ vars.ZERNIO_ACCOUNT_IDS }}
+          TIKTOK_PRIVACY: ${{ vars.TIKTOK_PRIVACY }}
+          VIDEO_SCALE: ${{ vars.VIDEO_SCALE }}
+          RENDER_TIMEOUT: ${{ vars.RENDER_TIMEOUT }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: run-${{ github.run_number }}
+          path: output/
+          retention-days: 14
+          if-no-files-found: ignore
