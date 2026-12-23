@@ -1,7 +1,7 @@
 {
   "1": {
-    "status": "unused",
-    "updated_at": "2026-12-23T03:55:11+00:00",
+    "status": "in_progress",
+    "updated_at": "2026-12-23T04:01:04+00:00",
     "attempts": 1,
     "last_error": "Zernio GET /posts failed: HTTP 401 {\"error\":\"Invalid, revoked or expired API key or OAuth access token.\",\"type\":\"authentication_error\",\"code\":\"invalid_credentials\",\"docUrl\":\"https://docs.zernio.com\"}"
   }
