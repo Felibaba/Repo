@@ -123,14 +123,15 @@ def _save_video(page, path):
 def _wait_for_render(page, errors, timeout):
     start, started, idle_since, last = time.time(), False, None, None
     while time.time() - start < timeout:
-        if page.is_visible("#dw"):
+        # Not "#dw is visible": Animate2's CSS shows that row even while it has `hidden` set.
+        if page.evaluate("() => typeof vidBlob !== 'undefined' && vidBlob !== null"):
             return
         busy = page.is_visible("#cx") or page.is_visible("#pg")
         started |= busy
         if started and not busy:
             idle_since = idle_since or time.time()
             if time.time() - idle_since > 30:
-                raise RenderError("Rendering stopped without offering a download")
+                raise RenderError(f"Rendering stopped without a video: {page.text_content('#st')}")
         else:
             idle_since = None
         if not started and time.time() - start > 60 and errors:
