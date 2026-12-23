@@ -1,8 +1,8 @@
 {
   "1": {
-    "status": "in_progress",
-    "updated_at": "2026-12-23T04:17:04+00:00",
-    "attempts": 2,
+    "status": "failed",
+    "updated_at": "2026-12-23T04:17:06+00:00",
+    "attempts": 3,
     "last_error": "0 active instagram accounts; connect one or set ZERNIO_ACCOUNT_IDS"
   }
 }
