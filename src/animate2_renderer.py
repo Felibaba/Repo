@@ -1,5 +1,5 @@
 """Drive the unmodified Animate2 page with Playwright and return a validated MP4."""
-import functools, json, logging, os, subprocess, threading, time
+import base64, functools, json, logging, os, subprocess, threading, time
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from playwright.sync_api import sync_playwright, Error as PlaywrightError
@@ -78,7 +78,7 @@ def render(script, voice, app_dir, out_dir):
             page.on("pageerror", lambda e: errors.append(str(e)))
             try:
                 page.goto(f"http://127.0.0.1:{server.server_port}/index.html", timeout=60_000)
-                for selector in ("#sc", "#af", "#rc", "#ql", "#dl"):
+                for selector in ("#sc", "#af", "#rc", "#ql"):
                     page.wait_for_selector(selector, state="attached", timeout=30_000)
                 caps = page.evaluate("""() => ({webcodecs: 'VideoEncoder' in window,
                     webgl: !!document.createElement('canvas').getContext('webgl')})""")
@@ -89,10 +89,8 @@ def render(script, voice, app_dir, out_dir):
                 page.select_option("#ql", scale)
                 page.click("#rc", timeout=60_000)
                 _wait_for_render(page, errors, timeout)
-                with page.expect_download(timeout=120_000) as info:
-                    page.click("#dl")
                 raw = out_dir / "raw.mp4"
-                info.value.save_as(raw)
+                _save_video(page, raw)
             except (PlaywrightError, RenderError) as e:
                 try:
                     page.screenshot(path=str(out_dir / "error.png"), full_page=True)
@@ -108,6 +106,18 @@ def render(script, voice, app_dir, out_dir):
     finally:
         server.shutdown()
     return finalize(raw, voice, out_dir / "video.mp4")
+
+
+def _save_video(page, path):
+    """Read the finished Blob (Animate2's `vidBlob`) directly; no download click needed."""
+    data = page.evaluate("""() => new Promise((resolve, reject) => {
+        if (typeof vidBlob === 'undefined' || !vidBlob) return reject(new Error('no finished video'));
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result.split(',')[1]);
+        reader.onerror = () => reject(reader.error);
+        reader.readAsDataURL(vidBlob);
+    })""")
+    Path(path).write_bytes(base64.b64decode(data))
 
 
 def _wait_for_render(page, errors, timeout):
