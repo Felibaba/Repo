@@ -6,8 +6,12 @@
     "last_error": "0 active instagram accounts; connect one or set ZERNIO_ACCOUNT_IDS"
   },
   "2": {
-    "status": "publishing",
-    "updated_at": "2026-12-24T13:13:28+00:00",
-    "post_id": "6b2d1a747b047bf806479bb0"
+    "status": "published",
+    "updated_at": "2026-12-24T13:29:28+00:00",
+    "post_id": "6b2d1a747b047bf806479bb0",
+    "urls": [
+      "https://www.tiktok.com/@tonightspick/video/7722858031331036422"
+    ],
+    "published_at": "2026-12-24T13:29:28+00:00"
   }
 }
