@@ -1,5 +1,5 @@
 """Provider-agnostic TTS client. The request shape comes entirely from configuration."""
-import base64, json, logging, os, subprocess, time
+import base64, json, logging, os, re, subprocess, time
 from pathlib import Path
 import requests
 
@@ -52,7 +52,17 @@ def request(method, url, **kw):
     raise TTSError(f"TTS service unavailable: {problem}")
 
 
+def spoken(script):
+    """Remove [bracketed cues] and emoji so the voice reads only the words."""
+    text = re.sub(r"\[[^\]]*\]", " ", script)
+    text = re.sub("[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D\u20E3]", "", text)
+    return re.sub(r" +([.,!?;:])", r"\1", " ".join(text.split()))
+
+
 def synthesize(script, out_dir):
+    script = spoken(script)
+    if not script:
+        raise TTSError("Script has no words once cues and emoji are removed")
     url = os.getenv("TTS_API_URL")
     template = os.getenv("TTS_BODY_TEMPLATE")
     if not url or not template:
