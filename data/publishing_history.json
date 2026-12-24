@@ -24,7 +24,12 @@
     "published_at": "2026-12-24T13:40:39+00:00"
   },
   "4": {
-    "status": "publishing",
-    "updated_at": "2026-12-24T15:47:17+00:00"
+    "status": "published",
+    "updated_at": "2026-12-24T15:57:01+00:00",
+    "post_id": "6b2d3e86aeed8a6c633cf6f7",
+    "urls": [
+      "https://www.tiktok.com/@tonightspick/video/7722897687351250177"
+    ],
+    "published_at": "2026-12-24T15:57:01+00:00"
   }
 }
