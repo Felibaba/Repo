@@ -1,6 +1,5 @@
-
 """Daily pipeline. DRY_RUN=1 renders a video without publishing or changing state."""
-import json, logging, os, sys
+import json, logging, os, sys, time
 from pathlib import Path
 
 import tts_client, animate2_renderer
@@ -39,7 +38,9 @@ def run(dry_run):
             rec = manager.history()[str(item["id"])]
             posts = [zernio.get_post(rec["post_id"])] if rec.get("post_id") else zernio.find(item["id"])
             if posts:
-                return 0 if settle(manager, item["id"], posts[0]) else 1
+                if not settle(manager, item["id"], posts[0]):
+                    return 1
+                continue                                  # confirmed: still post today's item
             log.info("No post exists for %s; releasing it", item["id"])
             manager.release(item["id"], "publish request never reached Zernio")
 
@@ -65,6 +66,11 @@ def run(dry_run):
         payload = build_payload(item, zernio.upload(video), accounts)
         manager.record(cid, "publishing")                 # pushed BEFORE the request leaves
         post = zernio.create(payload)
+        for _ in range(20):                               # TikTok can take a few minutes
+            if post.get("status") not in ("scheduled", "publishing", "processing", "pending"):
+                break
+            time.sleep(30)
+            post = zernio.get_post(post["_id"])
     except UnknownOutcome as e:
         log.error("Outcome unknown (%s). Left as 'publishing'; next run reconciles", e)
         return 1
