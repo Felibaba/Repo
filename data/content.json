@@ -1,11 +1,467 @@
 [
   {
     "id": 1,
-    "script": "Most people don't buy because you shouted louder. They buy because they understood you. So before your next post, ask one question: what problem does my customer want solved today? Say that first, in simple words. Then show how you solve it.",
+    "script": "Most people don't buy because you shouted louder. They buy because they understood you. So before your next post, ask one question: [❓] what problem does my customer want solved today? [🗣️] Say that first, in simple words. [✅] Then show how you solve it.",
     "caption": "Say the problem first, then the solution.",
-    "hashtags": ["marketing", "business", "smallbusiness"],
+    "hashtags": [
+      "marketing",
+      "business",
+      "smallbusiness"
+    ],
     "first_comment": "What problem does your business solve?",
-    "platforms": ["tiktok"],
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 2,
+    "script": "[📱] Amaka posted her shoes all week. [😶] Nobody bought. Then a friend asked, [❓] how much? Amaka froze. She never said it. [💰] Show the price, and let people decide.",
+    "caption": "Say the price. Do you show your prices?",
+    "hashtags": [
+      "sales",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "Do you show your prices?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 3,
+    "script": "[🍲] Two women sell the same rice. One writes, food available. The other writes, [🔥 HOT LUNCH] hot rice and chicken, delivered by one o'clock. [🤔] Who gets your order?",
+    "caption": "Two rice sellers. Which one would you buy from?",
+    "hashtags": [
+      "copywriting",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "Which one would you buy from?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 4,
+    "script": "[📱] She asked, how much? You replied. [👀] Seen. [🦗] Silence. Maybe she has money. You just gave her a price with no reason. [🎁] Tell her what she gets.",
+    "caption": "The silent customer. What do you say after the price?",
+    "hashtags": [
+      "sales",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "What do you say after the price?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 5,
+    "script": "[🧵] Bola wrote, we sew all styles. No calls. Then he wrote, [👗 READY IN 5 DAYS] your owambe dress, ready in five days. [📞] Now people knew why to call.",
+    "caption": "The tailor's promise. What can you promise and keep?",
+    "hashtags": [
+      "fashion",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "What can you promise and keep?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 6,
+    "script": "[💈] Tunde said he was the best barber. [🙄] Everybody says that. So he showed one haircut, before and after. [📸] Proof talks louder than praise.",
+    "caption": "The barber. What proof can you show?",
+    "hashtags": [
+      "proof",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "What proof can you show?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 7,
+    "script": "[🛍️] Ngozi posted twenty bags at once. [😵] Her customers got confused. Next day, she posted one bag and one price. [👜] Simple is easy to buy.",
+    "caption": "Too many items. How many items do you post at once?",
+    "hashtags": [
+      "marketing",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "How many items do you post at once?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 8,
+    "script": "[👀] Your customer is scrolling fast. You start with, good morning dear customers. [💨] Gone. Start with her problem instead. [💡] Tired of cold food at work?",
+    "caption": "The first line. Write your first line below.",
+    "hashtags": [
+      "hooks",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "Write your first line below.",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 9,
+    "script": "[🛒] Musa asked about a phone and disappeared. The seller waited. [⏰] Another seller followed up politely. Guess who got the sale? [🤝 FOLLOW UP]",
+    "caption": "Follow up. Do you follow up?",
+    "hashtags": [
+      "sales",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "Do you follow up?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 10,
+    "script": "[📚] Ada wrote, premium bespoke confectionery solutions. [🤨] Her neighbour wrote, [🎂 BIRTHDAY CAKES] birthday cakes. Which one did you understand first?",
+    "caption": "The big word. Say what you sell in three words.",
+    "hashtags": [
+      "copywriting",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "Say what you sell in three words.",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 11,
+    "script": "[📦] Kemi loved the dress but did not order. Why? [😟] She did not know how delivery works. Answer the fear before she asks.",
+    "caption": "Delivery fear. What do customers worry about?",
+    "hashtags": [
+      "trust",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "What do customers worry about?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 12,
+    "script": "[⏰] Last chance, he shouted. Every single day. [😂] Soon nobody believed him. Give a deadline only when it is true. [✅ KEEP YOUR WORD]",
+    "caption": "Real urgency. Have you seen fake urgency?",
+    "hashtags": [
+      "trust",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "Have you seen fake urgency?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 13,
+    "script": "[🍩] A woman sold puff puff by the road. She gave one child a taste. [😋] The mother came back with money. Let people try a little.",
+    "caption": "The free taste. What can people try first?",
+    "hashtags": [
+      "food",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "What can people try first?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 14,
+    "script": "[😠] A customer complained in public. The seller could fight. Instead she said, [🙏 SORRY, LET ME FIX IT] sorry, let me fix it. Others were watching.",
+    "caption": "Complaint. How do you handle complaints?",
+    "hashtags": [
+      "service",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "How do you handle complaints?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 15,
+    "script": "[📱] Fifty status posts in one day. [😴] People stopped looking. Three good posts can say more. [✨] Make each one give a reason.",
+    "caption": "The status. How often do you post?",
+    "hashtags": [
+      "whatsapp",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "How often do you post?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 16,
+    "script": "[🎯] Shoes for everyone, she wrote. Nobody felt called. Then she wrote, [👟] comfortable shoes for nurses who stand all day. Now one person said, that is me.",
+    "caption": "Who is it for. Who is your customer?",
+    "hashtags": [
+      "niche",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "Who is your customer?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 17,
+    "script": "[🗣️] He explained everything about his soap. Then he stopped. [😐] The customer said, okay. Always ask, [🧼 HOW MANY?] how many should I keep for you?",
+    "caption": "Ask for the order. Do you ask for the order?",
+    "hashtags": [
+      "sales",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "Do you ask for the order?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 18,
+    "script": "[📷] The cake was beautiful. The photo was dark. [🌑] Nobody could see it. Stand by a window and try again. [☀️]",
+    "caption": "The dark photo. Show us your best photo.",
+    "hashtags": [
+      "photography",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "Show us your best photo.",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 19,
+    "script": "[🙂] Chidi chased new customers every day. His old ones felt forgotten. One message, [💬 HOW IS IT?] how are you enjoying it, can open the door again.",
+    "caption": "Repeat buyer. Who should you message today?",
+    "hashtags": [
+      "retention",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "Who should you message today?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 20,
+    "script": "[💸] It is too expensive, she said. Don't argue. Show what is inside the price. [📦] Quality, delivery, and your support. Then let her choose.",
+    "caption": "Price complaint. What makes your price worth it?",
+    "hashtags": [
+      "pricing",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "What makes your price worth it?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 21,
+    "script": "[👵] Mama Ronke does not say, buy my pepper sauce. She says, I grind it fresh every morning. [🌶️] Now you can taste it.",
+    "caption": "The story of the maker. How is your product made?",
+    "hashtags": [
+      "story",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "How is your product made?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 22,
+    "script": "[📲] Call, text, visit, follow, share! [😵] Pick one. Tell people to send the word ORDER. [✅ ONE STEP]",
+    "caption": "One action. What is your one step?",
+    "hashtags": [
+      "marketing",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "What is your one step?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 23,
+    "script": "[🏪] A new shop opened and waited. [🕸️] Nobody came. The owner started telling neighbours what he sold and when. [📣] People cannot buy what they do not know.",
+    "caption": "The empty shop. Who knows about your business?",
+    "hashtags": [
+      "visibility",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "Who knows about your business?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 24,
+    "script": "[🧽] Don't just show the cleaning liquid. Show the dirty pot. [🍳] Then show it clean. [✨ SEE IT] People buy the result.",
+    "caption": "Show the result. What result do you sell?",
+    "hashtags": [
+      "content",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "What result do you sell?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 25,
+    "script": "[👭] Read your advert to a friend. Ask, what am I selling? [🤷] If she cannot answer, rewrite it. [✍️]",
+    "caption": "The friend test. Did your post pass?",
+    "hashtags": [
+      "copywriting",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "Did your post pass?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 26,
+    "script": "[🖼️] Sade spent her evening fighting with a design app. [😩] Her customers were waiting. With Postira, type your message and get a branded poster. [⚡ POSTIRA]",
+    "caption": "Poster problem. What would you put on your poster?",
+    "hashtags": [
+      "postira",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "What would you put on your poster?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 27,
+    "script": "[🙈] Femi hates showing his face. So he picked a presenter and added his own voice. [🎙️] Postira's Animate turns it into a talking video. [🎬 TRY IT FREE]",
+    "caption": "Camera shy. Are you camera shy?",
+    "hashtags": [
+      "postira",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "Are you camera shy?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 28,
+    "script": "[🤷] You changed the picture, the price and the words, all at once. Sales moved. Why? [🔍] Change one thing at a time.",
+    "caption": "The price of guessing. What will you test first?",
+    "hashtags": [
+      "testing",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "What will you test first?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 29,
+    "script": "[💌] A happy customer sent a kind voice note. The seller only smiled. [🙂] Ask permission to share it. [⭐ REAL REVIEWS] Never make one up.",
+    "caption": "Kind words. What did your last customer say?",
+    "hashtags": [
+      "proof",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "What did your last customer say?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 30,
+    "script": "[🏃] You copied your neighbour's post exactly. [🪞] Now you look the same. Say what is different about you. [💎]",
+    "caption": "The neighbour. What makes you different?",
+    "hashtags": [
+      "brand",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "What makes you different?",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "unused"
+  },
+  {
+    "id": 31,
+    "script": "[⏳] You are waiting for a perfect logo, perfect phone and perfect time. [😌] Your first customer only needs a clear offer. [🚀 START TODAY]",
+    "caption": "Start today. What will you post today?",
+    "hashtags": [
+      "motivation",
+      "business",
+      "smallbusiness"
+    ],
+    "first_comment": "What will you post today?",
+    "platforms": [
+      "tiktok"
+    ],
     "status": "unused"
   }
 ]
