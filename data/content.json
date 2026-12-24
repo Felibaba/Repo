@@ -1,467 +1,137 @@
 [
   {
     "id": 1,
-    "script": "Most people don't buy because you shouted louder. They buy because they understood you. So before your next post, ask one question: [❓] what problem does my customer want solved today? [🗣️] Say that first, in simple words. [✅] Then show how you solve it.",
-    "caption": "Say the problem first, then the solution.",
-    "hashtags": [
-      "marketing",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "What problem does your business solve?",
-    "platforms": [
-      "tiktok"
-    ],
+    "script": "Nicole McMillian was thinking about closing her coffee shop. Then she filmed herself making a giant iced coffee in a bucket and posted it on TikTok. The video went viral, and customers started lining up outside her shop. One simple video helped turn things around. If you need to create content for your business, use Postira. Check my bio to get started.",
+    "caption": "One video changed her coffee shop's story.",
+    "hashtags": ["smallbusiness", "contentmarketing", "tiktokmarketing", "postira"],
+    "first_comment": "What is one product in your business that deserves more attention?",
+    "platforms": ["tiktok"],
     "status": "unused"
   },
   {
     "id": 2,
-    "script": "[📱] Amaka posted her shoes all week. [😶] Nobody bought. Then a friend asked, [❓] how much? Amaka froze. She never said it. [💰] Show the price, and let people decide.",
-    "caption": "Say the price. Do you show your prices?",
-    "hashtags": [
-      "sales",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "Do you show your prices?",
-    "platforms": [
-      "tiktok"
-    ],
+    "script": "Judy Wang owned a small cafe in Illinois. Her ordinary food videos were not getting much attention. So she made a funny video promoting her pancakes. It attracted millions of views, and she reported that sales increased by 50 percent. Sometimes, showing your product in a different way makes all the difference. If you need to create content for your business, use Postira. Check my bio to get started.",
+    "caption": "She used humour to get people talking about pancakes.",
+    "hashtags": ["smallbusiness", "restaurantmarketing", "contentcreation", "postira"],
+    "first_comment": "Would you watch a funny advert from your favourite restaurant?",
+    "platforms": ["tiktok"],
     "status": "unused"
   },
   {
     "id": 3,
-    "script": "[🍲] Two women sell the same rice. One writes, food available. The other writes, [🔥 HOT LUNCH] hot rice and chicken, delivered by one o'clock. [🤔] Who gets your order?",
-    "caption": "Two rice sellers. Which one would you buy from?",
-    "hashtags": [
-      "copywriting",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "Which one would you buy from?",
-    "platforms": [
-      "tiktok"
-    ],
+    "script": "Big Lee's BBQ was struggling with falling sales. Then the owner changed his videos. Instead of only showing food, he started showing real interactions with customers. One video attracted around 100,000 views. People want to see more than what you sell. They also want to see the people behind it. If you need to create content for your business, use Postira. Check my bio to get started.",
+    "caption": "People connect with people, not just products.",
+    "hashtags": ["smallbusiness", "restaurantbusiness", "marketingtips", "postira"],
+    "first_comment": "Do you show the people behind your business in your content?",
+    "platforms": ["tiktok"],
     "status": "unused"
   },
   {
     "id": 4,
-    "script": "[📱] She asked, how much? You replied. [👀] Seen. [🦗] Silence. Maybe she has money. You just gave her a price with no reason. [🎁] Tell her what she gets.",
-    "caption": "The silent customer. What do you say after the price?",
-    "hashtags": [
-      "sales",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "What do you say after the price?",
-    "platforms": [
-      "tiktok"
-    ],
+    "script": "Fei Er Cottage wanted more people to notice its business online. Instead of posting the same ordinary food videos, it experimented with funny videos and unexpected edits. The business reported that its revenue tripled in less than two months. Sometimes, people remember a business because of how it presents itself. If you need to create content for your business, use Postira. Check my bio to get started.",
+    "caption": "A different way of presenting a business can get attention.",
+    "hashtags": ["smallbusiness", "socialmediamarketing", "contentideas", "postira"],
+    "first_comment": "Would you try a more creative style for your business adverts?",
+    "platforms": ["tiktok"],
     "status": "unused"
   },
   {
     "id": 5,
-    "script": "[🧵] Bola wrote, we sew all styles. No calls. Then he wrote, [👗 READY IN 5 DAYS] your owambe dress, ready in five days. [📞] Now people knew why to call.",
-    "caption": "The tailor's promise. What can you promise and keep?",
-    "hashtags": [
-      "fashion",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "What can you promise and keep?",
-    "platforms": [
-      "tiktok"
-    ],
+    "script": "A customer filmed cake jars from Rae's Got Cakes and posted them online. The video helped introduce the bakery's products to a much bigger audience. This is something many businesses forget: customers cannot buy a product they have never seen. Show people what you sell. If you need to create content for your business, use Postira. Check my bio to get started.",
+    "caption": "People need to see what you sell before they can want it.",
+    "hashtags": ["smallbusiness", "bakerybusiness", "productmarketing", "postira"],
+    "first_comment": "Which product in your business should more people see?",
+    "platforms": ["tiktok"],
     "status": "unused"
   },
   {
     "id": 6,
-    "script": "[💈] Tunde said he was the best barber. [🙄] Everybody says that. So he showed one haircut, before and after. [📸] Proof talks louder than praise.",
-    "caption": "The barber. What proof can you show?",
-    "hashtags": [
-      "proof",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "What proof can you show?",
-    "platforms": [
-      "tiktok"
-    ],
+    "script": "A video featuring a Coca-Cola float at Lexington Candy Shop in New York introduced the old-fashioned drink to a new audience. People became curious and started visiting to try it. The shop saw a lasting increase in demand for the drink. Sometimes, you do not need a new product. You need a better way to show the one you already have. If you need to create content for your business, use Postira. Check my bio to get started.",
+    "caption": "An old product can attract new attention.",
+    "hashtags": ["smallbusiness", "foodmarketing", "businessgrowth", "postira"],
+    "first_comment": "What is the oldest product you still sell?",
+    "platforms": ["tiktok"],
     "status": "unused"
   },
   {
     "id": 7,
-    "script": "[🛍️] Ngozi posted twenty bags at once. [😵] Her customers got confused. Next day, she posted one bag and one price. [👜] Simple is easy to buy.",
-    "caption": "Too many items. How many items do you post at once?",
-    "hashtags": [
-      "marketing",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "How many items do you post at once?",
-    "platforms": [
-      "tiktok"
-    ],
+    "script": "Fatima's Grill became widely noticed after a video showed its unusual Flamin' Hot Cheetos burger. People became curious about the burger and wanted to try it. Think about that. The restaurant already had food to sell. Showing one unusual item gave people a reason to pay attention. If you need to create content for your business, use Postira. Check my bio to get started.",
+    "caption": "One interesting product can make people curious.",
+    "hashtags": ["smallbusiness", "restaurantmarketing", "productpromotion", "postira"],
+    "first_comment": "What is the most unusual product you sell?",
+    "platforms": ["tiktok"],
     "status": "unused"
   },
   {
     "id": 8,
-    "script": "[👀] Your customer is scrolling fast. You start with, good morning dear customers. [💨] Gone. Start with her problem instead. [💡] Tired of cold food at work?",
-    "caption": "The first line. Write your first line below.",
-    "hashtags": [
-      "hooks",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "Write your first line below.",
-    "platforms": [
-      "tiktok"
-    ],
+    "script": "A creator shared the story of a struggling restaurant called Clawful. The video reached a huge audience, and the restaurant reported making 24,000 dollars that weekend. The video did not just show food. It showed the people and the story behind the business. Sometimes, your story is part of what you are selling. If you need to create content for your business, use Postira. Check my bio to get started.",
+    "caption": "Your business has a story worth showing.",
+    "hashtags": ["smallbusiness", "businessstory", "contentmarketing", "postira"],
+    "first_comment": "Have you ever shared the story behind your business?",
+    "platforms": ["tiktok"],
     "status": "unused"
   },
   {
     "id": 9,
-    "script": "[🛒] Musa asked about a phone and disappeared. The seller waited. [⏰] Another seller followed up politely. Guess who got the sale? [🤝 FOLLOW UP]",
-    "caption": "Follow up. Do you follow up?",
-    "hashtags": [
-      "sales",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "Do you follow up?",
-    "platforms": [
-      "tiktok"
-    ],
+    "script": "A small business cannot depend on people walking past its shop every day. It also needs people to discover it online. Businesses like In Blue Handmade have used TikTok to show their handmade products to new audiences. A good product deserves more than sitting quietly on a shelf. Give people a reason to notice it. If you need to create content for your business, use Postira. Check my bio to get started.",
+    "caption": "Do not let good products stay hidden.",
+    "hashtags": ["smallbusiness", "handmadebusiness", "onlinevisibility", "postira"],
+    "first_comment": "Do people online know what your business sells?",
+    "platforms": ["tiktok"],
     "status": "unused"
   },
   {
     "id": 10,
-    "script": "[📚] Ada wrote, premium bespoke confectionery solutions. [🤨] Her neighbour wrote, [🎂 BIRTHDAY CAKES] birthday cakes. Which one did you understand first?",
-    "caption": "The big word. Say what you sell in three words.",
-    "hashtags": [
-      "copywriting",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "Say what you sell in three words.",
-    "platforms": [
-      "tiktok"
-    ],
+    "script": "Liv Portio started DBL Jewelry as a teenager. She used social media to show her handmade jewellery and how she made each piece. Her small project grew into a much bigger business. Notice what she did: she did not just sell jewellery. She showed people the work behind it. If you need to create content for your business, use Postira. Check my bio to get started.",
+    "caption": "Show people how your products are made.",
+    "hashtags": ["smallbusiness", "jewelrybusiness", "productcontent", "postira"],
+    "first_comment": "Would you watch a video showing how a product is made?",
+    "platforms": ["tiktok"],
     "status": "unused"
   },
   {
     "id": 11,
-    "script": "[📦] Kemi loved the dress but did not order. Why? [😟] She did not know how delivery works. Answer the fear before she asks.",
-    "caption": "Delivery fear. What do customers worry about?",
-    "hashtags": [
-      "trust",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "What do customers worry about?",
-    "platforms": [
-      "tiktok"
-    ],
+    "script": "Bella Schwartz ran Ash and Bell Designs, selling handmade bandanas and accessories. She posted about her goal of reaching 10,000 followers. A popular creator noticed her products and shared them. Bella later reported receiving more than 200 orders. Sometimes, showing people your journey can help them discover what you sell. If you need to create content for your business, use Postira. Check my bio to get started.",
+    "caption": "Let people follow your business journey.",
+    "hashtags": ["smallbusiness", "handmadebusiness", "businessmarketing", "postira"],
+    "first_comment": "Have you ever shared a business goal with your audience?",
+    "platforms": ["tiktok"],
     "status": "unused"
   },
   {
     "id": 12,
-    "script": "[⏰] Last chance, he shouted. Every single day. [😂] Soon nobody believed him. Give a deadline only when it is true. [✅ KEEP YOUR WORD]",
-    "caption": "Real urgency. Have you seen fake urgency?",
-    "hashtags": [
-      "trust",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "Have you seen fake urgency?",
-    "platforms": [
-      "tiktok"
-    ],
+    "script": "A coffee shop called Nirvana Soul used social media to show people its drinks. When certain drinks appeared in popular videos, customers came looking for them. Some even sold out. The lesson is simple: do not assume customers already know your best products. Put them in front of people. If you need to create content for your business, use Postira. Check my bio to get started.",
+    "caption": "Your best product should not be a secret.",
+    "hashtags": ["smallbusiness", "coffeeshop", "productmarketing", "postira"],
+    "first_comment": "What is your best-selling product?",
+    "platforms": ["tiktok"],
     "status": "unused"
   },
   {
     "id": 13,
-    "script": "[🍩] A woman sold puff puff by the road. She gave one child a taste. [😋] The mother came back with money. Let people try a little.",
-    "caption": "The free taste. What can people try first?",
-    "hashtags": [
-      "food",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "What can people try first?",
-    "platforms": [
-      "tiktok"
-    ],
+    "script": "Andia's Ice Cream started making videos about the different flavours in its shop. Instead of simply telling people the ice cream was delicious, it gave viewers something interesting to watch. One video attracted more than two million views. Sometimes, the way you present a product makes people want to know more about it. If you need to create content for your business, use Postira. Check my bio to get started.",
+    "caption": "Do not just describe your product. Show it.",
+    "hashtags": ["smallbusiness", "icecreamshop", "contentideas", "postira"],
+    "first_comment": "What product could you demonstrate in a short video?",
+    "platforms": ["tiktok"],
     "status": "unused"
   },
   {
     "id": 14,
-    "script": "[😠] A customer complained in public. The seller could fight. Instead she said, [🙏 SORRY, LET ME FIX IT] sorry, let me fix it. Others were watching.",
-    "caption": "Complaint. How do you handle complaints?",
-    "hashtags": [
-      "service",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "How do you handle complaints?",
-    "platforms": [
-      "tiktok"
-    ],
+    "script": "A customer video helped bring attention to a bakery called La 57 in Dallas. The video showed its croissants, and more people began discovering the business. This is why presentation matters. You may have an excellent product, but people need to see it before they can become interested. If you need to create content for your business, use Postira. Check my bio to get started.",
+    "caption": "A good product needs to be seen.",
+    "hashtags": ["smallbusiness", "bakerymarketing", "productpromotion", "postira"],
+    "first_comment": "When did you last show your products online?",
+    "platforms": ["tiktok"],
     "status": "unused"
   },
   {
     "id": 15,
-    "script": "[📱] Fifty status posts in one day. [😴] People stopped looking. Three good posts can say more. [✨] Make each one give a reason.",
-    "caption": "The status. How often do you post?",
-    "hashtags": [
-      "whatsapp",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "How often do you post?",
-    "platforms": [
-      "tiktok"
-    ],
-    "status": "unused"
-  },
-  {
-    "id": 16,
-    "script": "[🎯] Shoes for everyone, she wrote. Nobody felt called. Then she wrote, [👟] comfortable shoes for nurses who stand all day. Now one person said, that is me.",
-    "caption": "Who is it for. Who is your customer?",
-    "hashtags": [
-      "niche",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "Who is your customer?",
-    "platforms": [
-      "tiktok"
-    ],
-    "status": "unused"
-  },
-  {
-    "id": 17,
-    "script": "[🗣️] He explained everything about his soap. Then he stopped. [😐] The customer said, okay. Always ask, [🧼 HOW MANY?] how many should I keep for you?",
-    "caption": "Ask for the order. Do you ask for the order?",
-    "hashtags": [
-      "sales",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "Do you ask for the order?",
-    "platforms": [
-      "tiktok"
-    ],
-    "status": "unused"
-  },
-  {
-    "id": 18,
-    "script": "[📷] The cake was beautiful. The photo was dark. [🌑] Nobody could see it. Stand by a window and try again. [☀️]",
-    "caption": "The dark photo. Show us your best photo.",
-    "hashtags": [
-      "photography",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "Show us your best photo.",
-    "platforms": [
-      "tiktok"
-    ],
-    "status": "unused"
-  },
-  {
-    "id": 19,
-    "script": "[🙂] Chidi chased new customers every day. His old ones felt forgotten. One message, [💬 HOW IS IT?] how are you enjoying it, can open the door again.",
-    "caption": "Repeat buyer. Who should you message today?",
-    "hashtags": [
-      "retention",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "Who should you message today?",
-    "platforms": [
-      "tiktok"
-    ],
-    "status": "unused"
-  },
-  {
-    "id": 20,
-    "script": "[💸] It is too expensive, she said. Don't argue. Show what is inside the price. [📦] Quality, delivery, and your support. Then let her choose.",
-    "caption": "Price complaint. What makes your price worth it?",
-    "hashtags": [
-      "pricing",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "What makes your price worth it?",
-    "platforms": [
-      "tiktok"
-    ],
-    "status": "unused"
-  },
-  {
-    "id": 21,
-    "script": "[👵] Mama Ronke does not say, buy my pepper sauce. She says, I grind it fresh every morning. [🌶️] Now you can taste it.",
-    "caption": "The story of the maker. How is your product made?",
-    "hashtags": [
-      "story",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "How is your product made?",
-    "platforms": [
-      "tiktok"
-    ],
-    "status": "unused"
-  },
-  {
-    "id": 22,
-    "script": "[📲] Call, text, visit, follow, share! [😵] Pick one. Tell people to send the word ORDER. [✅ ONE STEP]",
-    "caption": "One action. What is your one step?",
-    "hashtags": [
-      "marketing",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "What is your one step?",
-    "platforms": [
-      "tiktok"
-    ],
-    "status": "unused"
-  },
-  {
-    "id": 23,
-    "script": "[🏪] A new shop opened and waited. [🕸️] Nobody came. The owner started telling neighbours what he sold and when. [📣] People cannot buy what they do not know.",
-    "caption": "The empty shop. Who knows about your business?",
-    "hashtags": [
-      "visibility",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "Who knows about your business?",
-    "platforms": [
-      "tiktok"
-    ],
-    "status": "unused"
-  },
-  {
-    "id": 24,
-    "script": "[🧽] Don't just show the cleaning liquid. Show the dirty pot. [🍳] Then show it clean. [✨ SEE IT] People buy the result.",
-    "caption": "Show the result. What result do you sell?",
-    "hashtags": [
-      "content",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "What result do you sell?",
-    "platforms": [
-      "tiktok"
-    ],
-    "status": "unused"
-  },
-  {
-    "id": 25,
-    "script": "[👭] Read your advert to a friend. Ask, what am I selling? [🤷] If she cannot answer, rewrite it. [✍️]",
-    "caption": "The friend test. Did your post pass?",
-    "hashtags": [
-      "copywriting",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "Did your post pass?",
-    "platforms": [
-      "tiktok"
-    ],
-    "status": "unused"
-  },
-  {
-    "id": 26,
-    "script": "[🖼️] Sade spent her evening fighting with a design app. [😩] Her customers were waiting. With Postira, type your message and get a branded poster. [⚡ POSTIRA]",
-    "caption": "Poster problem. What would you put on your poster?",
-    "hashtags": [
-      "postira",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "What would you put on your poster?",
-    "platforms": [
-      "tiktok"
-    ],
-    "status": "unused"
-  },
-  {
-    "id": 27,
-    "script": "[🙈] Femi hates showing his face. So he picked a presenter and added his own voice. [🎙️] Postira's Animate turns it into a talking video. [🎬 TRY IT FREE]",
-    "caption": "Camera shy. Are you camera shy?",
-    "hashtags": [
-      "postira",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "Are you camera shy?",
-    "platforms": [
-      "tiktok"
-    ],
-    "status": "unused"
-  },
-  {
-    "id": 28,
-    "script": "[🤷] You changed the picture, the price and the words, all at once. Sales moved. Why? [🔍] Change one thing at a time.",
-    "caption": "The price of guessing. What will you test first?",
-    "hashtags": [
-      "testing",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "What will you test first?",
-    "platforms": [
-      "tiktok"
-    ],
-    "status": "unused"
-  },
-  {
-    "id": 29,
-    "script": "[💌] A happy customer sent a kind voice note. The seller only smiled. [🙂] Ask permission to share it. [⭐ REAL REVIEWS] Never make one up.",
-    "caption": "Kind words. What did your last customer say?",
-    "hashtags": [
-      "proof",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "What did your last customer say?",
-    "platforms": [
-      "tiktok"
-    ],
-    "status": "unused"
-  },
-  {
-    "id": 30,
-    "script": "[🏃] You copied your neighbour's post exactly. [🪞] Now you look the same. Say what is different about you. [💎]",
-    "caption": "The neighbour. What makes you different?",
-    "hashtags": [
-      "brand",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "What makes you different?",
-    "platforms": [
-      "tiktok"
-    ],
-    "status": "unused"
-  },
-  {
-    "id": 31,
-    "script": "[⏳] You are waiting for a perfect logo, perfect phone and perfect time. [😌] Your first customer only needs a clear offer. [🚀 START TODAY]",
-    "caption": "Start today. What will you post today?",
-    "hashtags": [
-      "motivation",
-      "business",
-      "smallbusiness"
-    ],
-    "first_comment": "What will you post today?",
-    "platforms": [
-      "tiktok"
-    ],
+    "script": "Murdoch Allan is a bakery in Scotland known for its traditional Aberdeen butteries. Online videos helped introduce this local product to more people. It is a simple lesson for every business: you do not have to sell something new every day. Sometimes, you just need to show people why what you already sell is worth trying. If you need to create content for your business, use Postira. Check my bio to get started.",
+    "caption": "You do not always need a new product. Show the one you have.",
+    "hashtags": ["smallbusiness", "bakerybusiness", "marketingtips", "postira"],
+    "first_comment": "What product should more people know about?",
+    "platforms": ["tiktok"],
     "status": "unused"
   }
 ]
