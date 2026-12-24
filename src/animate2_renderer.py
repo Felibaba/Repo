@@ -1,11 +1,12 @@
 """Drive the unmodified Animate2 page with Playwright and return a validated MP4."""
-import base64, functools, json, logging, os, subprocess, threading, time
+import base64, functools, json, logging, os, re, subprocess, threading, time
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from playwright.sync_api import sync_playwright, Error as PlaywrightError
 from tts_client import audio_duration
 
 log = logging.getLogger("renderer")
+PICTURES = Path(__file__).resolve().parents[1] / "data" / "pictures"
 ARGS = ["--autoplay-policy=no-user-gesture-required", "--ignore-gpu-blocklist",
         "--enable-unsafe-swiftshader", "--disable-background-timer-throttling",
         "--disable-renderer-backgrounding", "--disable-backgrounding-occluded-windows"]
@@ -86,6 +87,7 @@ def render(script, voice, app_dir, out_dir):
                 page.fill("#sc", script)
                 page.set_input_files("#af", str(voice))
                 page.wait_for_selector("#ux", state="visible", timeout=90_000)   # "Remove" = audio accepted
+                _add_pictures(page, script)
                 page.select_option("#ql", scale)
                 page.click("#rc", timeout=60_000)
                 _wait_for_render(page, errors, timeout)
@@ -106,6 +108,20 @@ def render(script, voice, app_dir, out_dir):
     finally:
         server.shutdown()
     return finalize(raw, voice, out_dir / "video.mp4")
+
+
+def _add_pictures(page, script):
+    """Upload data/pictures/* for [pic1], [pic2]... in number-aware filename order."""
+    wanted = [int(n) for n in re.findall(r"\[\s*pic\s*(\d+)\s*\]", script, re.I)]
+    if not wanted:
+        return
+    files = sorted((f for f in PICTURES.glob("*") if f.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp")),
+                   key=lambda f: [int(t) if t.isdigit() else t.lower() for t in re.split(r"(\d+)", f.name)])
+    if max(wanted) > len(files) or min(wanted) < 1:
+        raise RenderError(f"Script uses [pic{max(wanted)}] but data/pictures has {len(files)} picture(s)")
+    page.set_input_files("#pf", [str(f) for f in files])
+    page.wait_for_function("n => document.querySelector('#ph').textContent.startsWith(n + ' picture')",
+                           arg=len(files), timeout=60_000)
 
 
 def _save_video(page, path):
