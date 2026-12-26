@@ -1,5 +1,7 @@
 """Zernio API: presign -> PUT -> POST /v1/posts. Docs: https://docs.zernio.com"""
 import json, logging, os, time, uuid
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 import requests
 
 log = logging.getLogger("zernio")
@@ -17,6 +19,16 @@ class UnknownOutcome(Exception):
 
 def external_id(content_id):
     return f"animate2-{content_id}"
+
+
+def next_slot(hhmm, now=None):
+    """Next occurrence of HH:MM in Lagos, at least 10 minutes away."""
+    now = now or datetime.now(ZoneInfo("Africa/Lagos"))
+    hour, minute = map(int, hhmm.split(":"))
+    slot = now.replace(hour=hour, minute=minute, second=0, microsecond=0)
+    if slot < now + timedelta(minutes=10):
+        slot += timedelta(days=1)
+    return slot.strftime("%Y-%m-%dT%H:%M:%S")
 
 
 def build_payload(item, media_url, accounts):
@@ -39,6 +51,9 @@ def build_payload(item, media_url, accounts):
             "privacyLevel": os.getenv("TIKTOK_PRIVACY") or "PUBLIC_TO_EVERYONE",
             "allowComment": True, "allowDuet": True, "allowStitch": True,
             "contentPreviewConfirmed": True, "expressConsentGiven": True}
+    if os.getenv("POST_TIME"):
+        del body["publishNow"]
+        body.update(scheduledFor=next_slot(os.environ["POST_TIME"]), timezone="Africa/Lagos")
     return body
 
 
