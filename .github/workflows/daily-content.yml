@@ -1,7 +1,7 @@
 name: Daily content
 on:
   schedule:
-    - cron: "17 8 * * *"   # UTC. 08:17 UTC = 09:17 in Lagos
+    - cron: "23 22 * * *"   # UTC = 11:23pm Lagos; Zernio posts at POST_TIME
   workflow_dispatch:
     inputs:
       dry_run:
@@ -60,6 +60,7 @@ jobs:
           TTS_RESPONSE_FIELD: ${{ vars.TTS_RESPONSE_FIELD }}
           ZERNIO_ACCOUNT_IDS: ${{ vars.ZERNIO_ACCOUNT_IDS }}
           TIKTOK_PRIVACY: ${{ vars.TIKTOK_PRIVACY }}
+          POST_TIME: ${{ vars.POST_TIME }}
           VIDEO_SCALE: ${{ vars.VIDEO_SCALE }}
           RENDER_TIMEOUT: ${{ vars.RENDER_TIMEOUT }}
       - uses: actions/upload-artifact@v4
