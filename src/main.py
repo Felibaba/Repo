@@ -19,6 +19,10 @@ def settle(manager, content_id, post):
                        urls=[p.get("platformPostUrl") for p in post.get("platforms", [])])
         log.info("Published content %s", content_id)
         return True
+    if status == "scheduled" and os.getenv("POST_TIME"):
+        manager.record(content_id, "publishing", post_id=post_id)    # next run confirms it
+        log.info("Scheduled in Zernio for %s", post.get("scheduledFor"))
+        return True
     if status in ("scheduled", "publishing", "processing", "pending"):
         manager.record(content_id, "publishing", post_id=post_id)
         log.warning("Zernio has not finished (%s); the next run will check again", status)
@@ -67,7 +71,9 @@ def run(dry_run):
         manager.record(cid, "publishing")                 # pushed BEFORE the request leaves
         post = zernio.create(payload)
         for _ in range(20):                               # TikTok can take a few minutes
-            if post.get("status") not in ("scheduled", "publishing", "processing", "pending"):
+            waiting = ("publishing", "processing", "pending") if os.getenv("POST_TIME") else \
+                      ("scheduled", "publishing", "processing", "pending")
+            if post.get("status") not in waiting:
                 break
             time.sleep(30)
             post = zernio.get_post(post["_id"])
