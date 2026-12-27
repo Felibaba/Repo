@@ -32,6 +32,21 @@ def settle(manager, content_id, post):
     return False
 
 
+def preview_link(video):
+    """Upload the dry-run video to Zernio's temporary storage (no post is created) and show its link."""
+    if not os.getenv("ZERNIO_API_KEY"):
+        return
+    try:
+        url = Zernio().upload(video)
+    except Exception as e:                       # a preview problem must not fail the dry run
+        log.warning("No preview link: %s", e)
+        return
+    log.info("WATCH THE VIDEO: %s", url)
+    if os.getenv("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+            f.write(f"## [▶ Watch the dry run video]({url})\n")
+
+
 def run(dry_run):
     OUT.mkdir(exist_ok=True)
     manager = ContentManager()
@@ -66,6 +81,7 @@ def run(dry_run):
                                          os.getenv("APP_DIR") or ROOT / "animate2", OUT)
         if dry_run:
             log.info("Dry run complete: %s", video)
+            preview_link(video)
             return 0
         payload = build_payload(item, zernio.upload(video), accounts)
         manager.record(cid, "publishing")                 # pushed BEFORE the request leaves
