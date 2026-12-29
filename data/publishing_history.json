@@ -51,8 +51,12 @@
     "published_at": "2026-12-27T01:46:14+00:00"
   },
   "18": {
-    "status": "publishing",
-    "updated_at": "2026-12-28T02:17:41+00:00",
-    "post_id": "6b31c6c35ee6081a10f8894e"
+    "status": "published",
+    "updated_at": "2026-12-29T04:15:51+00:00",
+    "post_id": "6b31c6c35ee6081a10f8894e",
+    "urls": [
+      "https://www.tiktok.com/@tonightspick/video/7724246435251768584"
+    ],
+    "published_at": "2026-12-29T04:15:51+00:00"
   }
 }
