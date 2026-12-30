@@ -19,7 +19,7 @@ def settle(manager, content_id, post):
                        urls=[p.get("platformPostUrl") for p in post.get("platforms", [])])
         log.info("Published content %s", content_id)
         return True
-    if status == "scheduled" and os.getenv("POST_TIME"):
+    if status == "scheduled" and post.get("scheduledFor"):
         manager.record(content_id, "publishing", post_id=post_id)    # next run confirms it
         log.info("Scheduled in Zernio for %s", post.get("scheduledFor"))
         return True
