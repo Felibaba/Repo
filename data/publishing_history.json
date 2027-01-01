@@ -74,8 +74,12 @@
     "post_id": "6b3471aea33daec48bddb446"
   },
   "5": {
-    "status": "publishing",
-    "updated_at": "2026-12-31T02:56:18+00:00",
-    "post_id": "6b35c45092810dbff0ac86bf"
+    "status": "published",
+    "updated_at": "2027-01-01T02:54:28+00:00",
+    "post_id": "6b35c45092810dbff0ac86bf",
+    "urls": [
+      "https://www.tiktok.com/@tonightspick/video/7725360069608475924"
+    ],
+    "published_at": "2027-01-01T02:54:28+00:00"
   }
 }
